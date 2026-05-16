@@ -1,0 +1,55 @@
+# Karnataka Demo - Python Dependencies
+# Tested on Python 3.14.0
+# Last updated: 2026-05-16
+
+# Core scientific computing
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.12.0
+
+# Geospatial data handling
+geopandas>=0.14.0
+rasterio>=1.3.9
+shapely>=2.0.0
+fiona>=1.9.5
+pyproj>=3.6.0
+rtree>=1.2.0
+
+# Raster processing & remote sensing
+gdal>=3.8.0
+xarray>=2024.1.0
+rioxarray>=0.15.0
+
+# Machine Learning
+scikit-learn>=1.4.0
+imbalanced-learn>=0.12.0  # For handling imbalanced training data
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+folium>=0.15.0  # Interactive web maps
+
+# Jupyter environment
+jupyterlab>=4.0.0
+ipykernel>=6.29.0
+ipywidgets>=8.1.0
+
+# Report generation
+reportlab>=4.0.0
+fpdf2>=2.7.0
+markdown>=3.5.0
+
+# Data download & API access
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# Utilities
+tqdm>=4.66.0  # Progress bars
+python-dotenv>=1.0.0  # Environment variables
+pyyaml>=6.0.0  # Config files
+
+# Optional but recommended
+# earthengine-api>=0.1.384  # Google Earth Engine (requires separate auth)
+# contextily>=1.5.0  # Basemaps
