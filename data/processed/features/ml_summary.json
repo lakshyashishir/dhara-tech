@@ -1,0 +1,27 @@
+{
+  "approach": "MCE-only",
+  "n_positive_samples": 4,
+  "n_negative_samples": 20,
+  "feature_names": [
+    "aster_carbonate",
+    "aster_carbonate_synthetic",
+    "aster_clay",
+    "aster_clay_synthetic",
+    "aster_fe_oxide",
+    "aster_fe_oxide_synthetic",
+    "aster_silica",
+    "aster_silica_synthetic",
+    "hillshade",
+    "lineament_density",
+    "proximity_deposits",
+    "s2_carbonate_proxy",
+    "s2_clay_mineral_ratio",
+    "s2_ferrous_minerals",
+    "s2_iron_oxide_ratio",
+    "s2_ndvi",
+    "slope",
+    "topographic_roughness"
+  ],
+  "cv_results": {},
+  "feature_importance": []
+}

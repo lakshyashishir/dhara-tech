@@ -1,0 +1,103 @@
+{
+  "download_date": "2026-05-20T12:33:48.188680",
+  "scenes": [
+    {
+      "scene_id": "S2B_MSIL2A_20240313T050649_R019_T43PGQ_20240313T171334",
+      "bands": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B05",
+        "B06",
+        "B07",
+        "B11",
+        "B12",
+        "SCL"
+      ],
+      "dir": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PGQ_20240313T171334"
+    },
+    {
+      "scene_id": "S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956",
+      "bands": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B05",
+        "B06",
+        "B07",
+        "B11",
+        "B12",
+        "SCL"
+      ],
+      "dir": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956"
+    },
+    {
+      "scene_id": "S2A_MSIL2A_20240311T051651_R062_T43PGQ_20240311T114946",
+      "bands": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B05",
+        "B06",
+        "B07",
+        "B11",
+        "B12",
+        "SCL"
+      ],
+      "dir": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2A_MSIL2A_20240311T051651_R062_T43PGQ_20240311T114946"
+    },
+    {
+      "scene_id": "S2A_MSIL2A_20240308T050651_R019_T43PHR_20240308T101607",
+      "bands": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B05",
+        "B06",
+        "B07",
+        "B11",
+        "B12",
+        "SCL"
+      ],
+      "dir": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2A_MSIL2A_20240308T050651_R019_T43PHR_20240308T101607"
+    },
+    {
+      "scene_id": "S2B_MSIL2A_20240313T050649_R019_T43PGR_20240313T165319",
+      "bands": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B05",
+        "B06",
+        "B07",
+        "B11",
+        "B12",
+        "SCL"
+      ],
+      "dir": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PGR_20240313T165319"
+    },
+    {
+      "scene_id": "S2A_MSIL2A_20240308T050651_R019_T43PHS_20240308T101610",
+      "bands": [
+        "B02",
+        "B03",
+        "B04",
+        "B08",
+        "B05",
+        "B06",
+        "B07",
+        "B11",
+        "B12",
+        "SCL"
+      ],
+      "dir": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2A_MSIL2A_20240308T050651_R019_T43PHS_20240308T101610"
+    }
+  ],
+  "total_size_gb": 2.155547525,
+  "mosaic_dir": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/mosaic"
+}

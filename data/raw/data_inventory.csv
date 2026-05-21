@@ -1,0 +1,11 @@
+path,filename,size_mb,category,extension
+download_log.jsonl,download_log.jsonl,0.0,raw,.jsonl
+geology/ne_10m_rivers.geojson,ne_10m_rivers.geojson,0.07,geology,.geojson
+geology/ne_10m_roads.geojson,ne_10m_roads.geojson,0.11,geology,.geojson
+geology/india_states.geojson,india_states.geojson,0.9,geology,.geojson
+dem/synthetic_dem_karnataka.npy,synthetic_dem_karnataka.npy,15.0,dem,.npy
+dem/synthetic_dem_metadata.json,synthetic_dem_metadata.json,0.0,dem,.json
+dem/srtm_karnataka_30m.tif,srtm_karnataka_30m.tif,36.6,dem,.tif
+mineral_occurrences/ree_occurrences_literature.geojson,ree_occurrences_literature.geojson,0.01,mineral_occurrences,.geojson
+mineral_occurrences/mrds_full.zip,mrds_full.zip,25.79,mineral_occurrences,.zip
+mineral_occurrences/ree_occurrences_literature.csv,ree_occurrences_literature.csv,0.0,mineral_occurrences,.csv

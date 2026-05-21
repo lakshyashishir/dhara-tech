@@ -21,6 +21,8 @@ data/raw/**/*.shx
 data/raw/**/*.geojson
 data/raw/**/*.zip
 data/processed/**/*.tif
+*.npy
+*.npz
 
 # Keep directory structure
 !data/raw/.gitkeep
@@ -29,8 +31,9 @@ data/processed/**/*.tif
 
 # Outputs (generated files)
 reports/*.pdf
-data/outputs/*.png
-data/outputs/*.jpg
+data/outputs/**/*.png
+data/outputs/**/*.jpg
+data/outputs/**/*.html
 
 # IDE
 .vscode/

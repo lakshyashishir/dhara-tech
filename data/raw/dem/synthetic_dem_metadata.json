@@ -1,0 +1,24 @@
+{
+  "type": "synthetic_dem",
+  "description": "Simulated DEM based on known Karnataka topography (demo use only)",
+  "shape": [
+    1500,
+    2500
+  ],
+  "resolution_m": 100,
+  "resolution_deg": 0.001,
+  "bbox_wgs84": [
+    75.5,
+    13.0,
+    78.0,
+    14.5
+  ],
+  "epsg": 4326,
+  "elevation_range": [
+    494.7237243652344,
+    1372.101318359375
+  ],
+  "units": "meters",
+  "created": "2026-05-16T08:47:30.448628",
+  "note": "REPLACE WITH REAL SRTM DATA BEFORE USE"
+}

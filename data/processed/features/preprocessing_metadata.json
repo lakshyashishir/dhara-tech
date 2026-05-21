@@ -1,0 +1,29 @@
+{
+  "dem_shape": [
+    1500,
+    2500
+  ],
+  "grid_res_m": 100,
+  "aoi_bbox_wgs84": [
+    75.5,
+    13.0,
+    78.0,
+    14.5
+  ],
+  "target_crs": "EPSG:32643",
+  "evidence_layers": [
+    "slope",
+    "topographic_roughness",
+    "lineament_density",
+    "hillshade",
+    "aster_carbonate",
+    "aster_fe_oxide",
+    "aster_clay",
+    "aster_silica",
+    "proximity_deposits"
+  ],
+  "n_occurrences": 4,
+  "occurrence_files": [
+    "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/mineral_occurrences/ree_occurrences_literature.csv"
+  ]
+}

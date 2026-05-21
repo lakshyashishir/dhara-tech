@@ -1,0 +1,17 @@
+{"time": "2026-05-19T09:20:17.069476", "status": "info", "msg": "Strategy 1: NASA Earthdata via earthaccess"}
+{"time": "2026-05-19T09:20:17.069761", "status": "info", "msg": "No EARTHDATA_USERNAME env var. Trying .netrc file..."}
+{"time": "2026-05-19T09:20:17.069936", "status": "warn", "msg": "earthaccess auth error: No .netrc found at /Users/lakshya/.netrc. Skipping."}
+{"time": "2026-05-19T09:20:17.070015", "status": "info", "msg": "Strategy 2: USGS EarthExplorer M2M API"}
+{"time": "2026-05-19T09:20:17.070078", "status": "warn", "msg": "USGS_USERNAME or USGS_M2M_TOKEN env vars not set. Skipping."}
+{"time": "2026-05-19T09:20:17.070127", "status": "info", "msg": "To set up: register at https://ers.cr.usgs.gov/ \u2192 Profile \u2192 Access Request \u2192 M2M"}
+{"time": "2026-05-19T09:20:17.070173", "status": "info", "msg": "Searching NASA CMR for ASTER granules (no auth required for search)"}
+{"time": "2026-05-19T09:20:17.779222", "status": "error", "msg": "CMR search failed: 400 Client Error: Bad Request for url: https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AST_L1T&version=003&bounding_box=75.5%2C13.0%2C78.0%2C14.5&temporal%5B%5D=2021-11-01T00%3A00%3A00Z%2C2024-03-31T23%3A59%3A59Z&cloud_cover%5B%5D=%2C10&page_size=8&sort_key%5B%5D=start_date"}
+{"time": "2026-05-19T09:20:17.782776", "status": "info", "msg": "Strategy 3: ASTER GDEM v3 (free, no auth required)"}
+{"time": "2026-05-19T09:20:19.573352", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}
+{"time": "2026-05-19T09:20:20.857532", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}
+{"time": "2026-05-19T09:20:22.157108", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}
+{"time": "2026-05-19T09:20:23.446107", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}
+{"time": "2026-05-19T09:20:24.753389", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}
+{"time": "2026-05-19T09:20:26.035298", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}
+{"time": "2026-05-19T09:20:27.315428", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}
+{"time": "2026-05-19T09:20:28.601613", "status": "warn", "msg": "NASADEM tile not available at OpenTopo: 404"}

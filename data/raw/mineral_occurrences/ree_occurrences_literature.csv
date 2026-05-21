@@ -1,0 +1,16 @@
+name,state,lat,lon,deposit_type,commodity,source,confidence,data_source,download_date,in_karnataka_belt
+Ambadongar Carbonatite Complex,Gujarat (analog/northern),21.82,74.18,Carbonatite-REE,"REE, Nb, F",GSI Bulletin 1985; Singh et al. 2010,HIGH - confirmed carbonatite,Literature / Published Reports,2026-05-16,False
+Sevathur Carbonatite,Tamil Nadu,12.21,78.85,Carbonatite-REE,"REE, Nb",Viswanathan 1985,HIGH - confirmed carbonatite,Literature / Published Reports,2026-05-16,True
+Samalpatti Carbonatite,Tamil Nadu,12.15,78.72,Carbonatite-REE,"REE, F",Viswanathan 1985,HIGH,Literature / Published Reports,2026-05-16,True
+Hogenakal Carbonatite,Tamil Nadu/Karnataka border,12.1,77.78,Carbonatite,REE,Schleicher et al. 1998,HIGH,Literature / Published Reports,2026-05-16,True
+Nelliyalam Alkaline Complex,Kerala/Karnataka border,13.23,76.42,Alkaline intrusion,REE (potential),Kumar 2014,MEDIUM,Literature / Published Reports,2026-05-16,True
+Sivamalai Carbonatite,Tamil Nadu,11.18,77.5,Carbonatite-REE,"REE, Nb",Viswanathan & Khanna 1983,HIGH,Literature / Published Reports,2026-05-16,True
+Koraput Carbonatite,Odisha (analog),18.81,82.7,Carbonatite-REE,"REE, Nb, P",Doroshkevich et al. 2009,HIGH,Literature / Published Reports,2026-05-16,False
+Sung Valley Carbonatite,Meghalaya (analog),25.38,92.15,Carbonatite-REE,"REE, Nb, Cu",Srivastava 1997,HIGH,Literature / Published Reports,2026-05-16,False
+Chamarajanagar REE Anomaly,Karnataka,11.92,77.12,REE Anomaly,REE (exploration stage),GSI District Resource Map 2019,LOW-MEDIUM,Literature / Published Reports,2026-05-16,True
+Mysore Alkaline Province (N),Karnataka,13.52,76.58,Alkaline intrusion,"REE, Ti, Zr",Jayananda et al. 2006,MEDIUM,Literature / Published Reports,2026-05-16,True
+Hassan Schist Belt REE,Karnataka,13.0,76.1,Placer/REE,"REE, Ti",GSI Karnataka DRM 2018,MEDIUM,Literature / Published Reports,2026-05-16,True
+Chitradurga Greenstone Belt,Karnataka,14.23,76.4,Greenstone/REE anomaly,REE (minor),Jayananda et al. 2013,LOW,Literature / Published Reports,2026-05-16,True
+Mandya Alkaline Intrusion,Karnataka,12.52,76.9,Alkaline intrusion,"REE, Nb (potential)",Subramanian 2005,LOW-MEDIUM,Literature / Published Reports,2026-05-16,True
+Uttara Kannada Beach Placer,Karnataka,14.6,74.35,Beach Placer,"Monazite, Ilmenite, Garnet",IREL data 2020,HIGH - known placer,Literature / Published Reports,2026-05-16,True
+Udupi Beach Placer,Karnataka,13.34,74.74,Beach Placer,"Monazite, Zircon",IREL data 2020,HIGH - known placer,Literature / Published Reports,2026-05-16,True

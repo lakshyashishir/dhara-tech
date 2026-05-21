@@ -1,0 +1,13 @@
+{"timestamp": "2026-05-16T08:46:55.634478", "event": "srtm_dem_opentopo", "status": "success", "path": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/dem/srtm_karnataka_30m.tif", "size_mb": 36.596372}
+{"timestamp": "2026-05-16T08:47:19.511253", "event": "mrds_full_csv", "status": "success", "size_mb": 25.791223}
+{"timestamp": "2026-05-16T08:47:19.527119", "event": "literature_occurrences", "status": "success", "records": 15, "in_karnataka_belt": 12}
+{"timestamp": "2026-05-16T08:47:21.352665", "event": "india_boundaries", "status": "success", "states": 36}
+{"timestamp": "2026-05-16T08:47:24.805660", "event": "base_layer_ne_10m_rivers", "status": "success", "features": 13}
+{"timestamp": "2026-05-16T08:47:30.002295", "event": "base_layer_ne_10m_roads", "status": "success", "features": 75}
+{"timestamp": "2026-05-16T08:47:30.448975", "event": "synthetic_dem", "status": "success", "shape": [1500, 2500], "note": "demo fallback"}
+{"timestamp": "2026-05-16T08:57:19.196262", "event": "srtm_dem_opentopo", "status": "skipped", "reason": "file already exists", "path": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/dem/srtm_karnataka_30m.tif"}
+{"timestamp": "2026-05-16T08:57:28.343809", "event": "mrds_full_csv", "status": "success", "size_mb": 25.791223}
+{"timestamp": "2026-05-16T08:57:28.362372", "event": "literature_occurrences", "status": "success", "records": 15, "in_karnataka_belt": 12}
+{"timestamp": "2026-05-16T08:57:28.364314", "event": "aster_script", "status": "success"}
+{"timestamp": "2026-05-16T08:57:28.364558", "event": "sentinel_script", "status": "success"}
+{"timestamp": "2026-05-16T08:57:28.366543", "event": "data_inventory", "status": "success", "files": 10, "total_mb": 78.47999999999999}

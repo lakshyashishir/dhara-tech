@@ -1,0 +1,78 @@
+{"time": "2026-05-19T09:20:12.215497", "status": "info", "msg": "Connecting to Microsoft Planetary Computer STAC catalog..."}
+{"time": "2026-05-19T09:20:13.331013", "status": "info", "msg": "Searching S2 L2A: bbox=(75.5, 13.0, 78.0, 14.5), dates=('2023-11-01', '2024-03-31'), cloud<15%"}
+{"time": "2026-05-19T09:20:15.846924", "status": "info", "msg": "Found 12 scenes before dedup"}
+{"time": "2026-05-19T09:20:15.847032", "status": "success", "msg": "Selected 4 scenes (best per tile):"}
+{"time": "2026-05-19T09:20:15.847087", "status": "info", "msg": "  S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246  |  tile=43PES  |  cloud=0.0%  |  date=2024-03-26"}
+{"time": "2026-05-19T09:20:15.847116", "status": "info", "msg": "  S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429  |  tile=43PHR  |  cloud=0.0%  |  date=2024-03-23"}
+{"time": "2026-05-19T09:20:15.847141", "status": "info", "msg": "  S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351  |  tile=43PGR  |  cloud=0.0%  |  date=2024-03-26"}
+{"time": "2026-05-19T09:20:15.847164", "status": "info", "msg": "  S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200  |  tile=43PGS  |  cloud=0.0%  |  date=2024-03-23"}
+{"time": "2026-05-19T09:20:15.847194", "status": "info", "msg": "\nDownloading scene: S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246"}
+{"time": "2026-05-19T09:20:31.795118", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B02: saved 10.4 MB"}
+{"time": "2026-05-19T09:20:45.686089", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B03: saved 10.4 MB"}
+{"time": "2026-05-19T09:21:07.045014", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B04: saved 10.9 MB"}
+{"time": "2026-05-19T09:21:26.687912", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B08: saved 10.5 MB"}
+{"time": "2026-05-19T09:21:31.517726", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B05: saved 2.9 MB"}
+{"time": "2026-05-19T09:21:35.501451", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B06: saved 2.9 MB"}
+{"time": "2026-05-19T09:21:39.665804", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B07: saved 2.9 MB"}
+{"time": "2026-05-19T09:21:43.363855", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B11: saved 3.0 MB"}
+{"time": "2026-05-19T09:21:47.843469", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/B12: saved 3.0 MB"}
+{"time": "2026-05-19T09:21:48.515305", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PES_20240326T111246/SCL: saved 0.1 MB"}
+{"time": "2026-05-19T09:21:48.515603", "status": "info", "msg": "\nDownloading scene: S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429"}
+{"time": "2026-05-19T09:23:34.811899", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B02: saved 36.4 MB"}
+{"time": "2026-05-19T09:24:46.459958", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B03: saved 36.4 MB"}
+{"time": "2026-05-19T09:27:12.358545", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B04: saved 38.2 MB"}
+{"time": "2026-05-19T09:28:30.494540", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B08: saved 37.5 MB"}
+{"time": "2026-05-19T09:28:40.546637", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B05: saved 10.4 MB"}
+{"time": "2026-05-19T09:28:51.733790", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B06: saved 10.4 MB"}
+{"time": "2026-05-19T09:29:01.048285", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B07: saved 10.5 MB"}
+{"time": "2026-05-19T09:29:12.046696", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B11: saved 10.9 MB"}
+{"time": "2026-05-19T09:29:22.178387", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/B12: saved 10.8 MB"}
+{"time": "2026-05-19T09:29:23.556490", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PHR_20240323T101429/SCL: saved 0.2 MB"}
+{"time": "2026-05-19T09:29:23.556681", "status": "info", "msg": "\nDownloading scene: S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351"}
+{"time": "2026-05-19T09:31:07.983765", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B02: saved 68.8 MB"}
+{"time": "2026-05-19T09:32:49.138385", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B03: saved 68.5 MB"}
+{"time": "2026-05-19T09:34:37.363420", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B04: saved 72.2 MB"}
+{"time": "2026-05-19T09:36:22.231432", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B08: saved 69.2 MB"}
+{"time": "2026-05-19T09:36:51.568547", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B05: saved 19.5 MB"}
+{"time": "2026-05-19T09:37:18.685899", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B06: saved 19.2 MB"}
+{"time": "2026-05-19T09:37:47.532874", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B07: saved 19.4 MB"}
+{"time": "2026-05-19T09:38:16.851377", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B11: saved 20.4 MB"}
+{"time": "2026-05-19T09:38:45.522047", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/B12: saved 20.4 MB"}
+{"time": "2026-05-19T09:38:46.909231", "status": "success", "msg": "S2B_MSIL2A_20240326T051649_R062_T43PGR_20240326T102351/SCL: saved 0.5 MB"}
+{"time": "2026-05-19T09:38:46.909785", "status": "info", "msg": "\nDownloading scene: S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200"}
+{"time": "2026-05-19T09:39:15.073736", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B02: saved 16.1 MB"}
+{"time": "2026-05-19T09:39:44.673437", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B03: saved 15.9 MB"}
+{"time": "2026-05-19T09:40:15.247750", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B04: saved 16.9 MB"}
+{"time": "2026-05-19T09:40:41.731323", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B08: saved 16.1 MB"}
+{"time": "2026-05-19T09:40:50.219861", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B05: saved 4.7 MB"}
+{"time": "2026-05-19T09:40:57.442449", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B06: saved 4.6 MB"}
+{"time": "2026-05-19T09:41:05.405875", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B07: saved 4.6 MB"}
+{"time": "2026-05-19T09:41:15.157460", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B11: saved 4.8 MB"}
+{"time": "2026-05-19T09:41:22.683963", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/B12: saved 4.9 MB"}
+{"time": "2026-05-19T09:41:23.420185", "status": "success", "msg": "S2B_MSIL2A_20240323T050649_R019_T43PGS_20240323T101200/SCL: saved 0.1 MB"}
+{"time": "2026-05-19T09:41:23.420321", "status": "info", "msg": "\nMosaicking bands across scenes..."}
+{"time": "2026-05-19T09:41:34.054659", "status": "success", "msg": "Band B02: mosaic 4 tiles \u2192 S2_Karnataka_B02_mosaic.tif (127.1 MB)"}
+{"time": "2026-05-19T09:41:44.990227", "status": "success", "msg": "Band B03: mosaic 4 tiles \u2192 S2_Karnataka_B03_mosaic.tif (126.6 MB)"}
+{"time": "2026-05-19T09:41:54.821755", "status": "success", "msg": "Band B04: mosaic 4 tiles \u2192 S2_Karnataka_B04_mosaic.tif (133.3 MB)"}
+{"time": "2026-05-19T09:42:04.888085", "status": "success", "msg": "Band B08: mosaic 4 tiles \u2192 S2_Karnataka_B08_mosaic.tif (128.8 MB)"}
+{"time": "2026-05-19T09:42:06.845618", "status": "success", "msg": "Band B05: mosaic 4 tiles \u2192 S2_Karnataka_B05_mosaic.tif (36.2 MB)"}
+{"time": "2026-05-19T09:42:08.918081", "status": "success", "msg": "Band B06: mosaic 4 tiles \u2192 S2_Karnataka_B06_mosaic.tif (35.8 MB)"}
+{"time": "2026-05-19T09:42:10.888548", "status": "success", "msg": "Band B07: mosaic 4 tiles \u2192 S2_Karnataka_B07_mosaic.tif (36.1 MB)"}
+{"time": "2026-05-19T09:42:12.770406", "status": "success", "msg": "Band B11: mosaic 4 tiles \u2192 S2_Karnataka_B11_mosaic.tif (37.7 MB)"}
+{"time": "2026-05-19T09:42:14.695043", "status": "success", "msg": "Band B12: mosaic 4 tiles \u2192 S2_Karnataka_B12_mosaic.tif (37.6 MB)"}
+{"time": "2026-05-19T09:42:15.288703", "status": "success", "msg": "Band SCL: mosaic 4 tiles \u2192 S2_Karnataka_SCL_mosaic.tif (1.0 MB)"}
+{"time": "2026-05-19T09:42:15.292400", "status": "info", "msg": "\nReprojecting to EPSG:32643 at 30m..."}
+{"time": "2026-05-19T09:42:19.385726", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B02_UTM43N_30m.tif (14.7 MB)"}
+{"time": "2026-05-19T09:42:23.353672", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B03_UTM43N_30m.tif (15.2 MB)"}
+{"time": "2026-05-19T09:42:27.554206", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B04_UTM43N_30m.tif (16.1 MB)"}
+{"time": "2026-05-19T09:42:31.581197", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B08_UTM43N_30m.tif (16.1 MB)"}
+{"time": "2026-05-19T09:42:34.004793", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B05_UTM43N_30m.tif (16.0 MB)"}
+{"time": "2026-05-19T09:42:36.159492", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B06_UTM43N_30m.tif (15.8 MB)"}
+{"time": "2026-05-19T09:42:38.325827", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B07_UTM43N_30m.tif (16.0 MB)"}
+{"time": "2026-05-19T09:42:40.457656", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B11_UTM43N_30m.tif (16.8 MB)"}
+{"time": "2026-05-19T09:42:42.587620", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_B12_UTM43N_30m.tif (16.7 MB)"}
+{"time": "2026-05-19T09:42:44.038849", "status": "success", "msg": "Reprojected \u2192 S2_Karnataka_SCL_UTM43N_30m.tif (0.5 MB)"}
+{"time": "2026-05-19T09:42:44.038963", "status": "info", "msg": "\nComputing spectral indices for REE exploration..."}
+{"time": "2026-05-19T09:42:46.561549", "status": "success", "msg": "Index ndvi: saved to s2_ndvi.tif"}
+{"time": "2026-05-19T09:42:47.779437", "status": "success", "msg": "Index iron_oxide_ratio: saved to s2_iron_oxide_ratio.tif"}
+{"time": "2026-05-19T09:42:49.079280", "status": "success", "msg": "Index clay_mineral_ratio: saved to s2_clay_mineral_ratio.tif"}

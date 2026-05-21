@@ -1,0 +1,185 @@
+{
+  "total_found": 405,
+  "scenes": [
+    {
+      "granule_id": "AST_L1T_00401032015054021_20250803174003",
+      "date": "2015-01-03",
+      "cloud_cover": "37",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401032015054030_20250803174009",
+      "date": "2015-01-03",
+      "cloud_cover": "43",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401032015054039_20250803174021",
+      "date": "2015-01-03",
+      "cloud_cover": "24",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401032015054048_20250803174019",
+      "date": "2015-01-03",
+      "cloud_cover": "15",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401032015054057_20250803174019",
+      "date": "2015-01-03",
+      "cloud_cover": "17",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401052015052811_20250803183506",
+      "date": "2015-01-05",
+      "cloud_cover": "9",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401052015052820_20250803183510",
+      "date": "2015-01-05",
+      "cloud_cover": "2",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401052015052829_20250803183508",
+      "date": "2015-01-05",
+      "cloud_cover": "1",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401052015052837_20250803183519",
+      "date": "2015-01-05",
+      "cloud_cover": "1",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401122015053418_20250805204001",
+      "date": "2015-01-12",
+      "cloud_cover": "1",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401122015053427_20250805203956",
+      "date": "2015-01-12",
+      "cloud_cover": "0",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401122015053436_20250805203948",
+      "date": "2015-01-12",
+      "cloud_cover": "0",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401122015053445_20250805204000",
+      "date": "2015-01-12",
+      "cloud_cover": "0",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00401122015053454_20250805204013",
+      "date": "2015-01-12",
+      "cloud_cover": "1",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00403102015052805_20250805093118",
+      "date": "2015-03-10",
+      "cloud_cover": "0",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00403102015052814_20250805093120",
+      "date": "2015-03-10",
+      "cloud_cover": "0",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00403102015052823_20250805093136",
+      "date": "2015-03-10",
+      "cloud_cover": "1",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00403102015052832_20250805093141",
+      "date": "2015-03-10",
+      "cloud_cover": "1",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411032015054053_20250809105847",
+      "date": "2015-11-03",
+      "cloud_cover": "94",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411042015171431_20250808223432",
+      "date": "2015-11-04",
+      "cloud_cover": "100",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411042015171440_20250808223434",
+      "date": "2015-11-04",
+      "cloud_cover": "53",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411042015171448_20250808223437",
+      "date": "2015-11-04",
+      "cloud_cover": "73",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411042015171457_20250808223429",
+      "date": "2015-11-04",
+      "cloud_cover": "100",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411052015052833_20250809111837",
+      "date": "2015-11-05",
+      "cloud_cover": "8",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411052015052841_20250809111833",
+      "date": "2015-11-05",
+      "cloud_cover": "4",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411052015052850_20250809111843",
+      "date": "2015-11-05",
+      "cloud_cover": "31",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411052015052859_20250809111839",
+      "date": "2015-11-05",
+      "cloud_cover": "49",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411132015170848_20250809013455",
+      "date": "2015-11-13",
+      "cloud_cover": "98",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411202015171431_20250809033637",
+      "date": "2015-11-20",
+      "cloud_cover": "98",
+      "download_url": null
+    },
+    {
+      "granule_id": "AST_L1T_00411202015171440_20250809033643",
+      "date": "2015-11-20",
+      "cloud_cover": "92",
+      "download_url": null
+    }
+  ]
+}

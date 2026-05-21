@@ -1,0 +1,63 @@
+{
+  "scene_id": "S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956",
+  "date": "2024-03-13",
+  "cloud_cover": 0.000348,
+  "bbox": [
+    75.5,
+    13.0,
+    78.0,
+    14.5
+  ],
+  "bands_downloaded": [
+    {
+      "band": "B02",
+      "desc": "Blue",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B02.tif"
+    },
+    {
+      "band": "B03",
+      "desc": "Green",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B03.tif"
+    },
+    {
+      "band": "B04",
+      "desc": "Red",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B04.tif"
+    },
+    {
+      "band": "B08",
+      "desc": "NIR",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B08.tif"
+    },
+    {
+      "band": "B05",
+      "desc": "RedEdge1",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B05.tif"
+    },
+    {
+      "band": "B06",
+      "desc": "RedEdge2",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B06.tif"
+    },
+    {
+      "band": "B07",
+      "desc": "RedEdge3",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B07.tif"
+    },
+    {
+      "band": "B11",
+      "desc": "SWIR1",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B11.tif"
+    },
+    {
+      "band": "B12",
+      "desc": "SWIR2",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/B12.tif"
+    },
+    {
+      "band": "SCL",
+      "desc": "CloudMask",
+      "file": "/Users/lakshya/Developer/dhara-karnataka-demo/data/raw/remote_sensing/sentinel2/S2B_MSIL2A_20240313T050649_R019_T43PHQ_20240313T164956/SCL.tif"
+    }
+  ]
+}

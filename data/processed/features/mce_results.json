@@ -1,0 +1,152 @@
+{
+  "targets": [
+    {
+      "zone_id": "T01",
+      "centroid_lat": 13.7559,
+      "centroid_lon": 75.5979,
+      "prospectivity_score": 0.7117,
+      "max_score": 0.9232,
+      "area_pixels": 294800,
+      "area_sqkm": 2948.0,
+      "confidence": 0.7461,
+      "top_evidence": [
+        {
+          "layer": "lineament_density",
+          "value": 0.973
+        },
+        {
+          "layer": "proximity_deposits",
+          "value": 0.973
+        },
+        {
+          "layer": "slope",
+          "value": 0.948
+        }
+      ],
+      "recommendation": "PRIORITY 2: Soil sampling + ground geophysics (~\u20b915-20L)"
+    },
+    {
+      "zone_id": "T02",
+      "centroid_lat": 13.7708,
+      "centroid_lon": 75.9204,
+      "prospectivity_score": 0.691,
+      "max_score": 0.9325,
+      "area_pixels": 427763,
+      "area_sqkm": 4277.63,
+      "confidence": 0.7767,
+      "top_evidence": [
+        {
+          "layer": "lineament_density",
+          "value": 0.973
+        },
+        {
+          "layer": "proximity_deposits",
+          "value": 0.973
+        },
+        {
+          "layer": "topographic_roughness",
+          "value": 0.97
+        }
+      ],
+      "recommendation": "PRIORITY 3: Reconnaissance mapping + soil sampling (~\u20b98L)"
+    },
+    {
+      "zone_id": "T08",
+      "centroid_lat": 13.0772,
+      "centroid_lon": 77.8445,
+      "prospectivity_score": 0.6571,
+      "max_score": 0.6748,
+      "area_pixels": 37,
+      "area_sqkm": 0.37,
+      "confidence": 0.1097,
+      "top_evidence": [
+        {
+          "layer": "proximity_deposits",
+          "value": 0.973
+        },
+        {
+          "layer": "aster_clay",
+          "value": 0.959
+        },
+        {
+          "layer": "aster_fe_oxide",
+          "value": 0.951
+        }
+      ],
+      "recommendation": "PRIORITY 3: Reconnaissance mapping + soil sampling (~\u20b98L)"
+    },
+    {
+      "zone_id": "T06",
+      "centroid_lat": 14.4221,
+      "centroid_lon": 75.7741,
+      "prospectivity_score": 0.647,
+      "max_score": 0.7001,
+      "area_pixels": 11,
+      "area_sqkm": 0.11,
+      "confidence": 0.5707,
+      "top_evidence": [
+        {
+          "layer": "proximity_deposits",
+          "value": 0.973
+        },
+        {
+          "layer": "aster_carbonate",
+          "value": 0.901
+        },
+        {
+          "layer": "lineament_density",
+          "value": 0.676
+        }
+      ],
+      "recommendation": "PRIORITY 3: Reconnaissance mapping + soil sampling (~\u20b98L)"
+    },
+    {
+      "zone_id": "T04",
+      "centroid_lat": 14.4436,
+      "centroid_lon": 75.767,
+      "prospectivity_score": 0.6292,
+      "max_score": 0.6768,
+      "area_pixels": 10,
+      "area_sqkm": 0.1,
+      "confidence": 0.5974,
+      "top_evidence": [
+        {
+          "layer": "proximity_deposits",
+          "value": 0.973
+        },
+        {
+          "layer": "aster_carbonate",
+          "value": 0.924
+        },
+        {
+          "layer": "aster_clay",
+          "value": 0.672
+        }
+      ],
+      "recommendation": "PRIORITY 3: Reconnaissance mapping + soil sampling (~\u20b98L)"
+    }
+  ],
+  "weights": {
+    "aster_carbonate": 0.2808988764044944,
+    "lineament_density": 0.20224719101123595,
+    "aster_fe_oxide": 0.1348314606741573,
+    "aster_clay": 0.11235955056179776,
+    "topographic_roughness": 0.07865168539325844,
+    "slope": 0.05617977528089888,
+    "proximity_deposits": 0.1348314606741573
+  },
+  "stats": {
+    "mean_score": 0.4741639196872711,
+    "median_score": 0.42952433228492737,
+    "std_score": 0.11978178471326828,
+    "p75": 0.4998529851436615,
+    "p90": 0.7067564725875854,
+    "p95": 0.7209421992301941,
+    "area_pct_by_class": {
+      "very_high (\u22650.8)": 0.3424,
+      "high (0.6-0.8)": 18.951226666666667,
+      "moderate (0.4-0.6)": 56.27336,
+      "low (<0.4)": 24.433013333333335
+    }
+  }
+}
